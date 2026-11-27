@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal informasi kota: profil, wisata, berita, layanan publik, dan agenda kota.">
+  <title>Pesona — Malang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .bupati-section {
+      padding: 90px 0;
+      background: #f5f4ef;
+    }
+    .bupati-profile {
+      display: grid;
+      grid-template-columns: minmax(220px, 330px) 1fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .bupati-photo {
+      width: 100%;
+      max-height: 430px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 14px;
+      display: block;
+    }
+    .bupati-copy h2 {
+      margin: 12px 0;
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(28px, 4vw, 42px);
+      color: #176b3a;
+    }
+    .bupati-copy p {
+      line-height: 1.8;
+      color: #555;
+    }
+    .bupati-role {
+      font-weight: 700;
+      color: #176b3a !important;
+    }
+    .bupati-source {
+      display: inline-block;
+      margin-top: 12px;
+      color: #176b3a;
+      text-underline-offset: 4px;
+    }
+    @media (max-width: 700px) {
+      .bupati-profile {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .bupati-photo {
+        max-width: 280px;
+        margin: 0 auto;
+      }
+    }
+  </style>
+
+</head>
+<body>
+  <div class="announcement">
+    <div class="container announcement-inner">
+      <span><i class="live-dot"></i> PeSona Malang</span>
+      <span class="announcement-right">Jelajahi kota. Temukan ceritanya. <span class="arrow">↗</span></span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="RuangKota beranda">
+        <span class="brand-mark">R<span>K</span></span>
+        <span class="brand-name">Pe<span>Sona.</span><small>Malang</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a class="active" href="#top">Beranda</a>
+        <a href="#profil">Tentang Kota</a>
+        <a href="#jelajah">Jelajahi</a>
+        <a href="#berita">Berita</a>
+        <a href="#layanan">Layanan Publik</a>
+      </nav>
+      <a class="nav-cta" href="#jelajah">Mulai Jelajah <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <div class="hero-kicker"><span></span> SATU KOTA, BANYAK CERITA</div>
+        <h1>Temukan denyut<br>kehidupan <em>Malang.</em></h1>
+        <p>Kenali wajah kota dari sejarah, budaya, ruang publik, hingga cerita orang-orang di dalamnya.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#profil">Jelajahi kota <span>↗</span></a>
+          <a class="text-link" href="#video-story"><span class="play-icon">▶</span> Lihat cerita kota</a>
+        </div>
+        <div class="hero-caption"><span class="caption-line"></span><span>01 / 04</span><span>URBAN DISCOVERY</span></div>
+      </div>
+      <div class="hero-side-label">CITY GUIDE — EST. 2026</div>
+    </section>
+
+    <section class="quick-facts">
+      <div class="container facts-grid">
+        <div class="facts-intro"><span class="eyebrow">KOTA DALAM ANGKA</span><h2>Kenali lebih<br>dekat.</h2></div>
+        <div class="fact"><strong>12+</strong><span>Kawasan menarik<br>untuk dijelajahi</span></div>
+        <div class="fact"><strong>80+</strong><span>Destinasi dan ruang<br>publik pilihan</span></div>
+        <div class="fact"><strong>24/7</strong><span>Kota yang terus<br>bergerak</span></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="profil">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <img class="about-main-img" src="https://images.openai.com/static-rsc-4/DIrKvKwqnRPoE-pO8e0h07aX2-eUp92QlPvqP6IkT9CDuLlePCDdl1DPxRgxC9rzf2_sYOVgLvZcJN0ozcSwe_-E8qY_8qxMmmXseiAFGdsZaPQhk0aXrtKhd3v93cYH0DXesbSNqHM7lTyy05ztnfYCgWG9JY38YmkmjqJjikPpE8R1XbG7qsat75h-Qpny?purpose=fullsize" alt="Pemandangan kota metropolitan">
+          <div class="image-stamp"><span>DISCOVER</span><strong>MA-<br>LANG.</strong><small>PeSona JOURNAL</small></div>
+          <div class="image-index">FIG. 01 — CITYSCAPE</div>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow">01 / TENTANG KOTA</span>
+          <h2>Lebih dari sekadar<br>tempat untuk <em>tinggal.</em></h2>
+          <p class="lead">Malang is more than just a city. It is a beautiful blend of nature, culture, and unforgettable memories.</p>
+          <p>PeSona hadir sebagai pusat informasi untuk mengenal kota dengan cara yang lebih dekat. Temukan sejarah, kehidupan masyarakat, potensi wilayah, dan perkembangan kota dalam satu tempat.</p>
+          <a class="under-link" href="#sejarah">Kenali perjalanan kota <span>↗</span></a>
+          <div class="about-mini-stats"><div><strong>01</strong><span>Identitas</span></div><div><strong>02</strong><span>Komunitas</span></div><div><strong>03</strong><span>Inovasi</span></div></div>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-band" aria-label="Kategori informasi kota">
+      <div class="marquee-track"><span>HISTORY ✳ CULTURE ✳ PEOPLE ✳ PLACES ✳ COMMUNITY ✳ FUTURE ✳ </span><span>HISTORY ✳ CULTURE ✳ PEOPLE ✳ PLACES ✳ COMMUNITY ✳ FUTURE ✳ </span></div>
+    </section>
+
+    <section class="section explore-section" id="jelajah">
+      <div class="container">
+        <div class="section-top">
+          <div><span class="eyebrow">02 / TEMUKAN TEMPAT</span><h2>Jelajahi sudut<br><em>favorit Malang.</em></h2></div>
+          <div class="section-aside"><p>Dari landmark ikonik sampai tempat tersembunyi, pilih tujuan dan mulai petualanganmu.</p><a class="under-link" href="#peta">Lihat area Malang ↗</a></div>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter kategori destinasi">
+          <button class="filter-btn active" data-filter="all">Semua tempat <span>06</span></button>
+          <button class="filter-btn" data-filter="sejarah">Sejarah</button>
+          <button class="filter-btn" data-filter="alam">Alam</button>
+          <button class="filter-btn" data-filter="hiburan">Hiburan</button>
+        </div>
+        <div class="destination-grid" id="destinationGrid">
+          <article class="destination-card feature-card" data-category="sejarah">
+            <div class="destination-image"><img src="https://images.openai.com/static-rsc-4/GYJnZx-CFepxxrSsUwUAklPltXudDG-dvGN0vOfnHvYKGwOeL3KPXeIohVNeEwdjER1SXhuYkjJea3YYqSbxPRdoNmYyrWZEtFSwv7BJZfrMxR1Jma-bgLPEEqOfHvRVHn7HouSH3oxvKoavVZjMe2-u7FnaaZ_KDGQBvBozNAd7KXZrqveui1qMprXUJGA_?purpose=fullsize" alt="Bangunan bersejarah"><span class="image-number">01</span><span class="image-arrow">↗</span></div>
+            <div class="destination-meta"><span>SEJARAH & BUDAYA</span><span>★ PILIHAN EDITOR</span></div>
+            <h3>Kampung Warna-Warni</h3><p>Menelusuri arsitektur dan cerita dari masa ke masa.</p>
+          </article>
+          <article class="destination-card" data-category="alam">
+            <div class="destination-image"><img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Air_Terjun_Coban_Rondo.jpg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original" alt="Danau dan pegunungan"><span class="image-number">02</span><span class="image-arrow">↗</span></div>
+            <div class="destination-meta"><span>ALAM</span><span>RUANG TERBUKA</span></div>
+            <h3>Air Terjun Coban Rondo</h3><p>Beristirahat sejenak di tengah kesibukan.</p>
+          </article>
+          <article class="destination-card" data-category="hiburan">
+            <div class="destination-image"><img src="https://images.openai.com/static-rsc-4/bzqz767exCWpJCK9iR5DzTybEzgvzlOBU9EFKFq4K0GcBBl6wkqxce2L_aIGBtqkwTVXUQtDpJMRKZU2nUZ-N1I_WS1viVLt_9xW3jfUNaxPf179WJhNQbrhnWDDEXGmsmFFKA16JXfZ6Fx5JGc_RVaHfNBjqwV-FPIcuukWiYAa7CALJtVIDrF3JHN3Ibfi?purpose=fullsize" alt="Suasana kota malam"><span class="image-number">03</span><span class="image-arrow">↗</span></div>
+            <div class="destination-meta"><span>HIBURAN</span><span>KEHIDUPAN MALAM</span></div>
+            <h3>Kayutangan Heritage</h3><p>Menikmati energi kota saat matahari terbenam.</p>
+          </article>
+          <article class="destination-card" data-category="sejarah">
+            <div class="destination-image"><img src="https://images.openai.com/static-rsc-4/nCdpUfD4wml1j_K-prZ3qcKh0teibvqnXMVr8AhWIQlFRL0sP66TGWpMdZzxLt-UtKbUIKSQ7mrNg4hGvNCenqK6NaPqeT4g23m8FfwbdxxXSQGgU5pkk8My6Kk5iss2nFbzLla0qCrCsRIIF2uE2OU2Iql6wax5FtuO1ArnhvIvK9BGzADPzWBX_-IzDp1U?purpose=fullsize" alt="Arsitektur bangunan"><span class="image-number">04</span><span class="image-arrow">↗</span></div>
+            <div class="destination-meta"><span>ARSITEKTUR</span><span>LANDMARK</span></div>
+            <h3>Tugu Malang</h3><p>Mengenal karakter kota melalui bentuk bangunannya.</p>
+          </article>
+          <article class="destination-card" data-category="alam">
+            <div class="destination-image"><img src="https://permataindahpermaigroup.wordpress.com/wp-content/uploads/2017/09/mountain-bromo-desktop-wallpaper-hd.jpg?w=1400" alt="Hutan hijau"><span class="image-number">05</span><span class="image-arrow">↗</span></div>
+            <div class="destination-meta"><span>ALAM</span><span>EKOWISATA</span></div>
+            <h3>Gunung Bromo</h3><p>Menikmati panorama pegunungan, lautan pasir, dan keindahan matahari terbit yang memukau.</p>
+          </article>
+          <article class="destination-card" data-category="hiburan">
+            <div class="destination-image"><img src="https://images.openai.com/static-rsc-4/41ZXGjGtuiq_Sil30mZgVQ0Q1aks4zyZ-_qo-KGQjCvo3Vz9JwgAYNT704Y1s02S8t4nVEJAQr16agHX_CKqXy5zWJ4xBeuE3uAUmWR1PRvfJwNaceqvpy2dBCKc5avczyQGkcMZNTk9Gr64yI-G0SbVowMBxMaGWD9tmuFDBwNJsS5NjLV8Z7u-QYrX24l3?purpose=fullsize" alt="Pasar dan keramaian kota"><span class="image-number">06</span><span class="image-arrow">↗</span></div>
+            <div class="destination-meta"><span>KULINER</span><span>KULINER</span></div>
+            <h3>Kuliner Khas Malang</h3><p>Menjelajahi cita rasa kuliner lokal yang menjadi kebanggaan Malang.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="sejarah">
+      <div class="story-image"><img src="https://images.openai.com/static-rsc-4/HoKLHoxH5-sYjwm1sNnO2OkZhvi5gTqVPxMrk0uaVpcMqu-6M3fpH78evmNU2d7a5FidZOqt0R1skrxaM5e_pnoNU4KTN1o8ijcSgVYuhLJLkXpOOVICMS18bukg0ib54Rv-YvmXhPwYL8CRiML7U-Cr9n6C1yvfIFaK1wWtzDq6_jO-TOTr5-SuV2-LgSs3?purpose=fullsize" alt="Panorama kota saat senja"></div>
+      <div class="story-overlay"></div>
+      <div class="container story-content">
+        <span class="eyebrow">03 / JEJAK PERJALANAN</span>
+        <h2>Malang terus berubah.<br><em>Ceritanya tetap hidup.</em></h2>
+        <p>Memahami Malang berarti memahami perjalanan orang-orang, budaya, dan peristiwa yang membentuknya.</p>
+        <a class="button button-light" href="#berita">Baca cerita Malang <span>↗</span></a>
+      </div>
+      <div class="story-vertical">THE MALANG IS A LIVING STORY</div>
+    </section>
+
+    <section class="section news-section" id="berita">
+      <div class="container">
+        <div class="section-top">
+          <div><span class="eyebrow">04 / KABAR & CERITA</span><h2>Yang sedang<br><em>terjadi di Kota Malang.</em></h2></div>
+          <div class="section-aside"><p>Ikuti kabar, agenda, dan cerita menarik dari berbagai sudut kota Malang.</p><a class="under-link" href="#newsletter">Ikuti pembaruan ↗</a></div>
+        </div>
+        <div class="news-layout">
+          <article class="main-news">
+            <div class="news-image"><img src="https://images.openai.com/static-rsc-4/nSwMuWmvDreUD9r4GX0fQ3I7zXMEB567nrPW8TSZ5DZsL4U15UjGDzgjnP0pHwgNmu-yTcu4OHuyiZIOy9pErNattNqsbBTODYHjh012R8sod9Y3RX8ptAia2H0NoHuwBDhv41Yh3PRkTQrRLp--T14NqWXaUc9nrbP6koLSwzMjwp6J_UzTc-ClMpaYgYfr?purpose=fullsize" alt="Pemandangan gedung perkotaan"><span>FEATURED STORY</span></div>
+            <div class="news-meta">BUDAYA & EVENT <span>•</span> 5 MENIT BACA</div>
+            <h3>Kegiatan Budaya dan Festival yang Meramaikan Malang</h3>
+            <p>Kota Malang memiliki kekayaan seni dan budaya yang diwariskan dari generasi ke generasi. Mulai dari kesenian tradisional, tarian daerah, hingga berbagai kegiatan budaya yang mempererat kebersamaan masyarakat.</p>
+            <a class="under-link" href="#newsletter">Baca selengkapnya ↗</a>
+          </article>
+          <div class="news-list">
+            <article class="news-item"><div class="news-thumb"><img src="https://images.openai.com/static-rsc-4/UB_rrfpTLkMy7kszg1MDhd8mxkqcO-ZfThpzhd15BKaCuqc529s6gEeqyUwjbkJdZinSnoq97tjFuGWACG4u2sWFKiMUdDb8mV-HEUYQE-RXfEumVFsfdB8gfFopBig8iV3kDt8TAaLxgRLNlaomRdsUF7DHRUFUUbnO3TMyDbKjlaTa7YpfZuqj57w5TPMi?purpose=fullsize" alt="Kegiatan komunitas"></div><div><span class="news-meta">KOMUNITAS · 12 NOV 2026</span><h3>Komunitas lokal menghidupkan ruang kreatif</h3><a href="#newsletter">Baca cerita ↗</a></div></article>
+            <article class="news-item"><div class="news-thumb"><img src="https://images.openai.com/static-rsc-4/84tUPQ8m_3O64S_hGNTz1isJkBB-mWg0Qlu4ETN9uCYmdLEToW7b6b2te8E6VGPoYhCB28c5LyDhNfRrfXAHZncMDnctrU-cOYO_hyhoPDTfXpnRr4b0mX4qDgSCOxczpn0UGKu_W6v1nVXlSI2NKxaZ9ce2lELrJ0bRK5X1RIPicVxySRGgM6qaQWwdSisA?purpose=fullsize" alt="Ruang kerja modern"></div><div><span class="news-meta">INOVASI · 08 NOV 2026</span><h3>Malang sebagai kota pendidikan dan inovasi</h3><a href="#newsletter">Baca cerita ↗</a></div></article>
+            <article class="news-item"><div class="news-thumb"><img src="https://images.openai.com/static-rsc-4/5Tln8NHnnROFLaK8A4xZjaUACCeO_U3oDiYfEOlPmInNEp43IfF-ufM_lVyQsujDhtYWeb2up0mkGL11-p0Cs64RVUpDTjCvAfV7XUoFrEC-lJSwVWzk6HUdKpgzEWOghmBpQXTVY2479xtBfesrsuXJ9nKIno7UJv9iWTPJRe3N8O1jbjrMNEws6rn8YBx3?purpose=fullsize" alt="Taman saat pagi"></div><div><span class="news-meta">KOTA & PERKEMBANGAN · 02 NOV 2026</span><h3>Membangun Kota Malang yang nyaman untuk semua generasi</h3><a href="#newsletter">Baca cerita ↗</a></div></article>
+          </div>
+        </div>
+        <p class="sample-note">Catatan: berita pada template ini adalah konten contoh, bukan berita aktual.</p>
+      </div>
+    </section>
+
+
+    <section class="bupati-section section" id="bupati">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="eyebrow">PROFIL PEMIMPIN DAERAH</span>
+            <h2>Mengenal Bupati<br><em>Kabupaten Malang.</em></h2>
+          </div>
+        </div>
+        <div class="bupati-profile">
+          <img
+            class="bupati-photo"
+            src="data:image/jpeg;base64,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"
+            alt="Drs. H. M. Sanusi, M.M., Bupati Malang"
+            loading="lazy"
+          >
+          <div class="bupati-copy">
+            <span class="eyebrow">KEPALA DAERAH KABUPATEN MALANG</span>
+            <h2>Drs. H. M. Sanusi, M.M.</h2>
+            <p class="bupati-role">Bupati Malang Periode 2025–2030</p>
+            <p>
+              Drs. H. M. Sanusi, M.M. merupakan Bupati Kabupaten Malang
+              yang dilantik pada 20 Februari 2025 bersama Wakil Bupati
+              Dra. Hj. Lathifah Shohib. Keduanya memimpin pemerintahan
+              Kabupaten Malang untuk masa jabatan 2025–2030.
+            </p>
+            <a class="bupati-source" href="https://malangkab.go.id/content/presiden-ri-resmi-lantik-bupati-dan-wakil-bupati-malang-masa-jabatan-2025-2030-di-istana-negara" target="_blank" rel="noopener">
+              Sumber informasi resmi Pemkab Malang ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section section" id="layanan">
+      <div class="container">
+        <div class="section-top">
+          <div><span class="eyebrow">05 / INFORMASI WARGA</span><h2>Semua yang kamu<br><em>butuhkan.</em></h2></div>
+          <div class="section-aside"><p>Akses cepat ke informasi fasilitas dan kebutuhan publik di sekitar kota.</p></div>
+        </div>
+        <div class="service-grid">
+          <a class="service-card" href="#peta"><span class="service-icon">⌖</span><span><strong>Transportasi</strong><small>Rute dan mobilitas kota</small></span><b>↗</b></a>
+          <a class="service-card" href="#peta"><span class="service-icon">＋</span><span><strong>Fasilitas Kesehatan</strong><small>Rumah sakit dan klinik</small></span><b>↗</b></a>
+          <a class="service-card" href="#peta"><span class="service-icon">▤</span><span><strong>Pendidikan</strong><small>Sekolah dan universitas</small></span><b>↗</b></a>
+          <a class="service-card" href="#peta"><span class="service-icon">♧</span><span><strong>Ruang Terbuka</strong><small>Taman dan area publik</small></span><b>↗</b></a>
+          <a class="service-card" href="#peta"><span class="service-icon">⌂</span><span><strong>Pusat Layanan</strong><small>Informasi administrasi</small></span><b>↗</b></a>
+          <a class="service-card" href="#peta"><span class="service-icon">◎</span><span><strong>Info Darurat</strong><small>Kontak penting wilayah</small></span><b>↗</b></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-section" id="peta">
+      <div class="container map-grid">
+        <div class="map-copy"><span class="eyebrow">06 / TEMUKAN LOKASIMU</span><h2>Kota ada<br>di <em>genggaman.</em></h2><p>Gunakan peta untuk melihat kawasan dan merencanakan perjalanan. Peta contoh ini menampilkan area Malang.</p><a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=Malang" target="_blank" rel="noopener">Buka Google Maps ↗</a></div>
+        <div class="map-frame"><iframe title="Peta Malang" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1392117.2837594815!2d111.66403126824245!3d-8.603293592851047!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd62822063dc2fb%3A0x78879446481a4da2!2sMalang%2C%20Kota%20Malang%2C%20Jawa%20Timur!5e0!3m2!1sid!2sid!4v1795397314754!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="map-label"><span class="live-dot"></span> MALANG, INDONESIA</div></div>
+      </div>
+    </section>
+
+    <section class="newsletter-section" id="newsletter">
+      <div class="container newsletter-inner">
+        <div><span class="eyebrow">PESONA LETTER</span><h2>Cerita kota, langsung<br>ke <em>layar kamu.</em></h2><p>Formulir demo — belum mengirim data ke server.</p></div>
+        <form class="newsletter-form" id="newsletterForm"><label for="email">Alamat email</label><div class="input-row"><input id="email" type="email" placeholder="nama@email.com" required><button type="submit" aria-label="Kirim email">↗</button></div><small id="formMessage">Dengan berlangganan, kamu setuju menerima pembaruan RuangKota.</small></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="#top"><span class="brand-mark">R<span>K</span></span><span class="brand-name">Pe<span>Sona.</span><small>PORTAL INFORMASI KOTA</small></span></a><p>Ruang untuk mengenal kota lebih dekat. Temukan tempat, cerita, dan inspirasi dari lingkungan sekitarmu.</p></div>
+      <div class="footer-column"><strong>JELAJAHI</strong><a href="#profil">Tentang Kota</a><a href="#jelajah">Destinasi</a><a href="#sejarah">Sejarah</a><a href="#berita">Berita</a></div>
+      <div class="footer-column"><strong>INFORMASI</strong><a href="#layanan">Layanan Publik</a><a href="#peta">Peta Kota</a><a href="#newsletter">Newsletter</a><a href="#top">Kontak</a></div>
+      <div class="footer-column footer-social"><strong>IKUTI KAMI</strong><a href="#top">Instagram ↗</a><a href="#top">YouTube ↗</a><a href="#top">Facebook ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 PESONA. TEMPLATE WEBSITE INFORMASI KOTA.</span><a href="#top">KEMBALI KE ATAS ↑</a></div>
+  </footer>
+
+</body>
+</html>
